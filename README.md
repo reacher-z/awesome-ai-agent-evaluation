@@ -126,6 +126,7 @@ agents exist?"; reputation answers "which are trustworthy?".
   online scoring, cost attribution, CI quality gates.
 - **[Langfuse](https://langfuse.com)** — Open-source LLM engineering platform: tracing,
   evals, prompt management, datasets; self-hostable. (MIT core.)
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Connectors for measuring AI application and agent outputs and retaining measurement evidence. Integrations include runnable examples; live measurement requests use the NeoMundi API.
 
 ## Security red-teaming
 
